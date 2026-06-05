@@ -1,3 +1,4 @@
+import DemoBanner from './components/DemoBanner'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Reassurance from './components/Reassurance'
@@ -19,6 +20,7 @@ export default function App() {
       >
         Aller au contenu principal
       </a>
+      <DemoBanner />
       <Header />
       <main>
         <Hero />
